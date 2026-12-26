@@ -1,0 +1,43 @@
+# senhas e chaves
+*chave*.txt
+SENHAS*
+.env*
+.dev.vars*
+*.pem
+*.pfx
+*.key
+
+# dados de clientes e bancos locais
+*.csv
+importacao*.sql
+*.db
+*.sqlite*
+
+# dependências, caches e compilados
+node_modules/
+.wrangler/
+%USERPROFILE%/
+__pycache__/
+*.obj
+*.lib
+*.pdb
+*.ilk
+*.pch
+*.tlog
+*.ipch
+*.res
+*.log
+*.ini
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+*.zip
+*.tar.gz
+
+# código de terceiros e saídas do discador (baixar de novo quando precisar)
+discador-teste/baixados/
+discador-teste/pronto/
+discador-teste/fonte/pjproject/
+discador-teste/fonte/sqlitecpp/
+discador-teste/GuiviDiscador-Instalar.exe

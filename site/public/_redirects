@@ -1,0 +1,9 @@
+# Endereços antigos do WordPress. /revendas/ e /contato/ não entram: a Cloudflare já trata a barra final.
+/como-funciona /pabx-em-nuvem 301
+/como-funciona/ /pabx-em-nuvem 301
+/precos /planos 301
+/precos/ /planos 301
+/equipamentos /pabx-em-nuvem 301
+/equipamentos/ /pabx-em-nuvem 301
+/sample-page / 301
+/sample-page/ / 301

@@ -1,0 +1,22 @@
+name = "painel-guivi"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+
+workers_dev = true
+
+[triggers]
+crons = ["0 * * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "painel-guivi"
+database_id = "PREENCHER"
+
+# arquivos que qualquer um pode baixar (o instalador do discador)
+[assets]
+directory = "./public"
+
+# usuários do servidor de telefonia que entram no painel (a senha é conferida lá)
+# usuário=id da revenda; o master, que vê tudo, vai em ADMIN_SERVIDOR
+[vars]
+REVENDAS_SERVIDOR = ""  # usuario=id da revenda

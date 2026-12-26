@@ -1,0 +1,12 @@
+{
+  "name": "painel-guivi",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "local": "node local.mjs",
+    "test": "node teste.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}

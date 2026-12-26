@@ -1,0 +1,7 @@
+name = "painel-guivi"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "public"
+
+[[services]]
+binding = "PAINEL"
+service = "painel-guivi"

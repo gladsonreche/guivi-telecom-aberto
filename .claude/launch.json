@@ -1,0 +1,7 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "painel", "runtimeExecutable": "node", "runtimeArgs": ["painel/local.mjs"], "port": 8787 },
+    { "name": "site", "runtimeExecutable": "node", "runtimeArgs": ["painel/node_modules/wrangler/bin/wrangler.js", "dev", "--config", "site/wrangler.toml", "--port", "8788"], "port": 8788 }
+  ]
+}

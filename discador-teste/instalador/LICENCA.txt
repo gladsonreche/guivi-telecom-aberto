@@ -1,0 +1,11 @@
+Guivi Discador - Guivi Telecom (https://guivitelecom.com.br/)
+
+Este programa é uma versão modificada do MicroSIP (https://www.microsip.org/),
+Copyright (C) MicroSIP, e usa a biblioteca PJSIP (https://www.pjsip.org/).
+
+É um software livre, distribuído sob a GNU General Public License, versão 2 ou
+posterior. O texto completo da licença está no arquivo GPL-2.txt.
+O programa é fornecido sem qualquer garantia.
+
+Código-fonte: quem recebe este programa tem direito ao código-fonte completo
+desta versão. Solicite à Guivi Telecom pelo site https://guivitelecom.com.br/
